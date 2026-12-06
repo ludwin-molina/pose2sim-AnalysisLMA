@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSimDocument Version="40500">
+	<InverseKinematicsTool>
+		
+		<results_directory>D:/GitHub/pose2sim-AnalysisLMA/Study1/results/subject3/mot</results_directory>
+		
+		<model_file>D:/GitHub/pose2sim-AnalysisLMA/Study1/results/subject3/static_scaled_pose2sim.osim</model_file>
+		
+		<constraint_weight>Inf</constraint_weight>
+		
+		<accuracy>1.0000000000000001e-05</accuracy>
+		
+		<time_range>0.0 11.616666666666667</time_range>
+		
+		<output_motion_file>D:/GitHub/pose2sim-AnalysisLMA/Study1/results/subject3/mot/degraded_fixed.mot</output_motion_file>
+		
+		<report_errors>true</report_errors>
+		
+		<IKTaskSet>
+			<objects>
+				<IKMarkerTask name="Nose">
+					
+					<apply>true</apply>
+					
+					<weight>0.1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="Head">
+					
+					<apply>true</apply>
+					
+					<weight>0.1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="Neck">
+					
+					<apply>true</apply>
+					
+					<weight>0.2</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LShoulder">
+					
+					<apply>true</apply>
+					
+					<weight>2</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RShoulder">
+					
+					<apply>true</apply>
+					
+					<weight>2</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LElbow">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RElbow">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LWrist">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RWrist">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="Hip">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LHip">
+					
+					<apply>true</apply>
+					
+					<weight>2</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RHip">
+					
+					<apply>true</apply>
+					
+					<weight>2</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LKnee">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RKnee">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LAnkle">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RAnkle">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LBigToe">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LSmallToe">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LHeel">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RBigToe">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RSmallToe">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RHeel">
+					
+					<apply>true</apply>
+					
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKCoordinateTask name="L5_S1_Flex_Ext">
+					
+					<apply>true</apply>
+					
+					<weight>0.1</weight>
+					
+					<value_type>default_value</value_type>
+					
+					<value>0</value>
+				</IKCoordinateTask>
+			</objects>
+			<groups />
+		</IKTaskSet>
+		
+		<marker_file>D:/GitHub/pose2sim-AnalysisLMA/Study1/subjects/subject3/session/squats1_degraded/pose-3d/squats1_degraded_0-698_filt_butterworth.trc</marker_file>
+		
+		<coordinate_file>Unassigned</coordinate_file>
+		
+		<report_marker_locations>false</report_marker_locations>
+	</InverseKinematicsTool>
+</OpenSimDocument>

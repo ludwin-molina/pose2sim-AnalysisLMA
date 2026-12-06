@@ -1,0 +1,326 @@
+[project]
+project_dir = "."
+multi_person = false
+participant_height = "auto"
+participant_mass = 70.0
+frame_rate = 60
+frame_range = "all"
+exclude_from_batch = ["squats1_degraded"]
+
+[pose]
+pose_model = "Body_with_feet"
+mode = "balanced"
+det_frequency = 4
+device = "CUDA"
+backend = "onnxruntime"
+parallel_workers_pose = 5
+display_detection = false
+overwrite_pose = false
+save_video = "none"
+blur_faces = false
+output_format = "openpose"
+handle_LR_swap = false
+undistort_points = false
+average_likelihood_threshold = 0.5
+tracking_mode = "sports2d"
+predict_displacement = false
+match_by = "keypoints"
+max_distance_px = 250
+min_iou = 0.2
+max_unseen_frames = 100
+
+[[pose.CUSTOM]]
+name = "Hip"
+id = 19
+
+[[pose.CUSTOM.children]]
+name = "RHip"
+id = 12
+
+[[pose.CUSTOM.children.children]]
+name = "RKnee"
+id = 14
+
+[[pose.CUSTOM.children.children.children]]
+name = "RAnkle"
+id = 16
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "RBigToe"
+id = 21
+
+[[pose.CUSTOM.children.children.children.children.children]]
+name = "RSmallToe"
+id = 23
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "RHeel"
+id = 25
+
+[[pose.CUSTOM.children]]
+name = "LHip"
+id = 11
+
+[[pose.CUSTOM.children.children]]
+name = "LKnee"
+id = 13
+
+[[pose.CUSTOM.children.children.children]]
+name = "LAnkle"
+id = 15
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "LBigToe"
+id = 20
+
+[[pose.CUSTOM.children.children.children.children.children]]
+name = "LSmallToe"
+id = 22
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "LHeel"
+id = 24
+
+[[pose.CUSTOM.children]]
+name = "Neck"
+id = 18
+
+[[pose.CUSTOM.children.children]]
+name = "Head"
+id = 17
+
+[[pose.CUSTOM.children.children.children]]
+name = "Nose"
+id = 0
+
+[[pose.CUSTOM.children.children]]
+name = "RShoulder"
+id = 6
+
+[[pose.CUSTOM.children.children.children]]
+name = "RElbow"
+id = 8
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "RWrist"
+id = 10
+
+[[pose.CUSTOM.children.children]]
+name = "LShoulder"
+id = 5
+
+[[pose.CUSTOM.children.children.children]]
+name = "LElbow"
+id = 7
+
+[[pose.CUSTOM.children.children.children.children]]
+name = "LWrist"
+id = 9
+
+[synchronization]
+synchronization_gui = false
+display_sync_plots = false
+save_sync_plots = false
+keypoints_to_consider = "all"
+approx_time_maxspeed = "auto"
+time_range_around_maxspeed = 2.0
+likelihood_threshold_synchronization = 0.4
+filter_cutoff = 6
+filter_order = 4
+
+[calibration]
+calibration_type = "convert"
+
+[calibration.convert]
+convert_from = "opencap"
+
+[calibration.convert.caliscope]
+
+[calibration.convert.qualisys]
+binning_factor = 1
+
+[calibration.convert.optitrack]
+
+[calibration.convert.vicon]
+
+[calibration.convert.opencap]
+
+[calibration.convert.easymocap]
+
+[calibration.convert.biocv]
+
+[calibration.convert.anipose]
+
+[calibration.convert.freemocap]
+
+[calibration.calculate]
+save_debug_images = true
+
+[calibration.calculate.intrinsics]
+board_type = "chess"
+square_size = 60
+marker_resolution = 5
+show_detection_intrinsics = true
+overwrite_intrinsics = false
+extract_every_N_sec = 1
+corners_nb = [
+    4,
+    7,
+]
+
+[calibration.calculate.extrinsics]
+extrinsics_method = "scene"
+show_reprojection_error = true
+calculate_extrinsics = true
+moving_cameras = false
+
+[calibration.calculate.extrinsics.scene]
+object_coords_3d = [
+    [
+    -2.0,
+    0.3,
+    0.0,
+],
+    [
+    -2.0,
+    0.0,
+    0.0,
+],
+    [
+    -2.0,
+    0.0,
+    0.05,
+],
+    [
+    -2.0,
+    -0.3,
+    0.0,
+],
+    [
+    0.0,
+    0.3,
+    0.0,
+],
+    [
+    0.0,
+    0.0,
+    0.0,
+],
+    [
+    0.0,
+    0.0,
+    0.05,
+],
+    [
+    0.0,
+    -0.3,
+    0.0,
+],
+]
+
+[calibration.calculate.extrinsics.static]
+board_position = "vertical"
+square_size = 60
+marker_resolution = 5
+corners_nb = [
+    4,
+    7,
+]
+
+[calibration.calculate.extrinsics.charuco]
+square_size = 60
+marker_resolution = 5
+corners_nb = [
+    4,
+    7,
+]
+
+[calibration.calculate.extrinsics.keypoints]
+
+[personAssociation.single_person]
+likelihood_threshold_association = 0.3
+reproj_error_threshold_association = 20
+tracked_keypoint = "Neck"
+
+[personAssociation.multi_person]
+reconstruction_error_threshold = 0.1
+min_affinity = 0.2
+
+[triangulation]
+reproj_error_threshold_triangulation = 15
+likelihood_threshold_triangulation = 0.3
+min_cameras_for_triangulation = 2
+predict_displacement = false
+match_by = "keypoints"
+max_distance_m = 1.0
+max_unseen_frames = 100
+interp_if_gap_smaller_than = 20
+interpolation = "linear"
+remove_incomplete_frames = false
+sections_to_keep = "all"
+min_chunk_size = 10
+fill_large_gaps_with = "last_value"
+show_interp_indices = true
+make_c3d = false
+
+[filtering]
+reject_outliers = true
+filter = true
+type = "butterworth"
+display_figures = false
+save_filt_plots = false
+make_c3d = false
+
+[filtering.butterworth]
+cut_off_frequency = 6
+order = 4
+
+[filtering.kalman]
+trust_ratio = 500
+smooth = true
+
+[filtering.one_euro]
+cut_off_frequency = 4
+beta = 1.5
+d_cut_off_frequency = 1.0
+
+[filtering.gcv_spline]
+cut_off_frequency = "auto"
+smoothing_factor = 1.0
+
+[filtering.acc_minimizing]
+cut_off_frequency = 6
+
+[filtering.loess]
+nb_values_used = 5
+
+[filtering.gaussian]
+sigma_kernel = 1
+
+[filtering.median]
+kernel_size = 3
+
+[filtering.butterworth_on_speed]
+cut_off_frequency = 10
+order = 4
+
+[markerAugmentation]
+feet_on_floor = false
+make_c3d = true
+
+[kinematics]
+use_augmentation = false
+use_simple_model = true
+filter_ik = false
+ik_filter_type = "acc_minimizing"
+make_bvh = false
+right_left_symmetry = true
+default_height = 1.7
+parallel_workers_kinematics = "auto"
+remove_individual_scaling_setup = false
+remove_individual_ik_setup = false
+large_hip_knee_angles = 45
+trimmed_extrema_percent = 50
+
+[logging]
+use_custom_logging = false

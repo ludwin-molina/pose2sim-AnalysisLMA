@@ -12,7 +12,7 @@ maintainers = [
     {name = "David Pagnon", email = "contact@david-pagnon.com"},
 ]
 description = "Markerless kinematics with any cameras — From 2D Pose estimation to 3D OpenSim motion"
-readme = "README.md"
+readme = "docs/Pose2Sim.md"
 requires-python = ">=3.11"
 keywords = ["markerless", "kinematics", "OpenPose", "OpenSim", "3D human pose", "biomechanics", "mocap", "blender", "motion capture"]
 license = "BSD-3-Clause"

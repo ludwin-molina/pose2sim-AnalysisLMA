@@ -1,0 +1,9 @@
+condition,joint,delta_rmse_quality_minus_fixed_deg
+original,hip_flexion_r,-0.0012430842638480044
+original,hip_flexion_l,0.00028817747704579233
+original,knee_angle_r,-0.0021913674876827827
+original,knee_angle_l,0.0016525399874396385
+degraded,hip_flexion_r,-0.3735058128248028
+degraded,hip_flexion_l,-0.46866887846854155
+degraded,knee_angle_r,0.3426407426758544
+degraded,knee_angle_l,0.18744714431188214

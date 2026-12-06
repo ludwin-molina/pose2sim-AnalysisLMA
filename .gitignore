@@ -1,4 +1,5 @@
 **/__pycache__/
+Study1/.venv/
 **/build/
 *.pyc
 logs.txt*
@@ -12,6 +13,9 @@ dist/
 **/*.c3d
 **/*.json
 !funding.json
+!.vscode/settings.json
+!Study1/results/**
+!Study1/results/**/*.json
 .DS_Store
 
 **/Calib_qualisys.toml

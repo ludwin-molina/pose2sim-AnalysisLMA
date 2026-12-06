@@ -1,0 +1,31 @@
+{
+  "sign_flips": {
+    "hip_flexion_r": 1,
+    "hip_flexion_l": 1,
+    "knee_angle_r": 1,
+    "knee_angle_l": 1
+  },
+  "mean_delta_rmse_quality_minus_fixed_deg": {
+    "original": 0.0023016608891719414,
+    "degraded": -0.09398392465388383
+  },
+  "joints": [
+    "hip_flexion_r",
+    "hip_flexion_l",
+    "knee_angle_r",
+    "knee_angle_l"
+  ],
+  "note": "Negative delta RMSE means quality weights agree with the marker reference better than fixed weights.",
+  "pose_seconds": {
+    "static1": 17.560602799989283,
+    "squats1": 64.13074739999138
+  },
+  "mean_marker_residual": {
+    "original_equal": 0.03817227212034384,
+    "original_fixed": 0.04787885915472779,
+    "original_quality": 0.04791022110792742,
+    "degraded_equal": 0.03902623614613181,
+    "degraded_fixed": 0.04892648300859598,
+    "degraded_quality": 0.04850338525310411
+  }
+}

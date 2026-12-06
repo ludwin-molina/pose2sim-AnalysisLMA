@@ -1,0 +1,21 @@
+{
+  "subjects": [
+    "subject2",
+    "subject3",
+    "subject4",
+    "subject5",
+    "subject7",
+    "subject8",
+    "subject9",
+    "subject10",
+    "subject11"
+  ],
+  "excluded": {
+    "subject6": "This participant chose not to share their videos publicly."
+  },
+  "mean_of_joint_mean_delta_rmse_quality_minus_fixed_deg": {
+    "original": 0.00017830146987736958,
+    "degraded": -0.15981101599986744
+  },
+  "note": "Negative delta RMSE means quality weights agree with the marker reference better than fixed weights. These nine squats do not generalize further."
+}

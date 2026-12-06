@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.env.windows": {
+    "PATH": "D:\\GitHub\\pose2sim-AnalysisLMA\\Study1\\.venv\\Scripts;${env:PATH}"
+  },
+  "python.defaultInterpreterPath": "D:\\GitHub\\pose2sim-AnalysisLMA\\Study1\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true
+}
